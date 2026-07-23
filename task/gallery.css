@@ -1,0 +1,74 @@
+body {
+    background: #011c4b;
+    color: white;
+    margin: 30px;          /* Reset browser default margin */
+    padding: 0;
+    width: 100%;
+}
+
+h1 {
+    color: rgb(246, 207, 35); /* Sets header text color */
+    margin-top: 20px; /* Adds spacing above the header */
+    margin-bottom: 10px; /* Adds spacing below the header */
+    
+}
+
+table {
+    width: 100%;
+    background-color: #1a1a2e;
+    color: white;
+    overflow-x: auto; /* Allows horizontal scrolling on smaller screens */
+    
+    
+    padding: 20px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* Force table columns to have equal width */
+table {
+    width: 100%;
+    table-layout: fixed; /* Ensures each of the 3 columns is exactly 33.33% wide */
+    border-collapse: collapse;
+    background-color: #1a1a2e;
+    color: white;
+}
+
+/* Equal padding and centering inside table cells */
+table th {
+    padding: 15px;          /* Equal gap around all sides */
+    text-align: center;
+    vertical-align: middle;
+}
+
+table a {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Force all images to uniform dimensions */
+table img {
+    display: block;
+    width: 100%;             /* Fills the cell width uniformly */
+    height: 350px;           /* Set a uniform height for every image */
+    object-fit: cover;       /* Crops excess naturally without stretching or distortion */
+    border-radius: 4px;      /* Optional: subtle rounded corners */
+}
+
+footer {
+    background: #012a70;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+
+}
+
+footer a {
+    color: rgb(247, 222, 206);
+    text-decoration: none;
+    padding: 5px;
+}

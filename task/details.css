@@ -1,0 +1,57 @@
+body {
+    background: #011c4b;
+    color: white;
+    margin: 30px;          /* Reset browser default margin */
+    padding: 0;
+    width: 100%;
+}
+
+h1 {
+    color: rgb(246, 207, 35); /* Sets header text color */
+    margin-top: 20px; /* Adds spacing above the header */
+    margin-bottom: 10px; /* Adds spacing below the header */
+}
+
+h2 {
+    color: rgb(201, 79, 3); /* Sets header text color */
+    margin-top: 20px; /* Adds spacing above the header */
+    margin-bottom: 10px; /* Adds spacing below the header */
+}
+
+ol {
+    list-style-type: decimal; /* Uses decimal numbering for ordered lists */
+    padding-left: 0px; /* Adds left padding for better alignment */
+
+}
+
+p strong {
+    color: antiquewhite;
+}
+
+button {
+    background: rgb(1, 12, 99);
+    padding: 10px 20px; /* Added top/bottom padding for better touch targets */
+    margin: 10px;
+    color: white;
+    border: solid 1px rgb(247, 222, 206);
+    cursor: pointer;
+}
+
+.dw a {
+    color: rgb(247, 222, 206);
+    text-decoration: none;
+}
+
+footer {
+    background: #012a70;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+
+}
+
+footer a {
+    color: rgb(247, 222, 206);
+    text-decoration: none;
+    padding: 5px;
+}

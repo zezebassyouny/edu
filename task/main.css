@@ -1,0 +1,101 @@
+/* 1. Remove max-width from body so headers/banners can touch the screen edges */
+body {
+    background: #011c4b;
+    color: white;
+    margin: 0;          /* Reset browser default margin */
+    padding: 0;
+    width: 100%;
+}
+
+/* 2. Full-width header */
+header, #top {
+    background: #012a70;
+    text-align: center;   
+    padding: 10px;
+    width: 100%;        /* Spans edge-to-edge */
+}
+
+/* 3. Full-width photo banner */
+#banner {
+    width: 100%;
+    overflow: hidden;
+}
+
+#banner img {
+    width: 100%;        /* Stretches full-width across screen */
+    height: 350px;      /* Set a height that fits your design */
+    object-fit: cover;  /* Prevents the image from stretching or distorting */
+    display: block;
+}
+
+/* 4. Wrap your main content (tables, player, text) in this container in HTML */
+.container {
+    max-width: 1200px;  /* Keeps body content neat and readable on huge screens */
+    margin: 0 auto;     /* Centers content */
+    padding: 0 15px;    /* Adds safe padding on mobile so content doesn't hit screen edges */
+}
+
+/* 5. Auto-adjusting Responsive Elements */
+table {
+    border: 1px solid white;
+    padding: 10px;
+    width: 100%;        /* Allows table to shrink/expand with screen */
+    max-width: 100%;
+}
+
+table img {
+    max-width: 100%;    /* Makes table images scale down on smaller screens */
+    height: auto;
+    padding: 10px;      /* Reduced from 50px to prevent overflow on mobile */
+}
+
+button {
+    background: rgb(1, 12, 99);
+    padding: 10px 20px; /* Added top/bottom padding for better touch targets */
+    margin: 10px;
+    color: white;
+    border: dashed 1px rgb(247, 222, 206);
+    cursor: pointer;
+}
+
+nav a, table a {
+    color: rgb(247, 222, 206);
+    text-decoration: none;
+}
+
+#audioPlayer {
+    width: 100%;
+    margin: 10px 0;
+    background-color: #04043f;
+    padding: 15px;
+    border-radius: 10px;
+    box-sizing: border-box; /* Prevents padding from breaking 100% width */
+}
+
+h1 {
+    color: rgb(246, 207, 35);
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+h2,h3 {
+    color: rgb(201, 79, 3);
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: #012a70;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+
+}
+
+footer a {
+    color: rgb(247, 222, 206);
+    text-decoration: none;
+    padding: 5px;
+}
+
+
